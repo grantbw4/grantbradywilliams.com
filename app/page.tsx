@@ -87,6 +87,14 @@ export default function Home() {
             external={true}
             category="project"
           />
+          <ProjectCard
+            title="Record Pit"
+            description="Explore my top 100 albums, songs, and artists from Amazon Music in an interactive ball pit. Each record is sized by listening time and can be picked up and tossed."
+            tags={['Data Visualization', 'Music', 'JavaScript']}
+            link="https://grantbw4.github.io/record-pit/"
+            external={true}
+            category="project"
+          />
         </div>
         <div className="mt-8 sm:mt-12 text-center">
           <Link

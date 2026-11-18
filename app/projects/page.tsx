@@ -67,6 +67,14 @@ export default function Projects() {
       category: "project" as const,
     },
     {
+      title: "Record Pit",
+      description: "Explore my top 100 albums, songs, and artists from Amazon Music in an interactive ball pit. Each record is sized by listening time and can be picked up and tossed.",
+      tags: ["Data Visualization", "Music", "JavaScript"],
+      link: "https://grantbw4.github.io/record-pit/",
+      external: true,
+      category: "project" as const,
+    },
+    {
       title: "Rotten Tomatoes & Box Office Revenue",
       description: "Regression discontinuity analysis investigating whether Rotten Tomatoes' Fresh/Rotten classification causally influences box office performance in the post-COVID era, using 621 wide releases from 2021–2026.",
       tags: ["R", "Causal Inference", "Regression Discontinuity", "Data Visualization"],
