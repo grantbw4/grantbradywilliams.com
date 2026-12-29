@@ -1,4 +1,3 @@
-import FeaturedResearch from '@/components/FeaturedResearch'
 import Link from 'next/link'
 import ProjectCard from '@/components/ProjectCard'
 
@@ -48,7 +47,6 @@ export default function Home() {
           <span className="hero-heading inline-block cursor-default">Featured Work</span>
         </h2>
         <div className="grid gap-6 sm:gap-8">
-          <FeaturedResearch />
           <ProjectCard
             title="Senior Thesis with Professor Raj Chetty"
             description="Harvard Statistics Department senior thesis under Professor Raj Chetty and Matthew Staiger exploring the spatial relationship between Latter-day Saint adherence, upward mobility, and social capital. Sample available here; email me for full access."
@@ -56,6 +54,22 @@ export default function Home() {
             link="https://drive.google.com/file/d/1usLG2Rx_HCd5rbTRvsgQsT3cCtX73kE4/view?usp=sharing"
             external={true}
             category="paper"
+          />
+          <ProjectCard
+            title="2026 Midterms Forecast"
+            description="Built a Bayesian hierarchical model to forecast the 2026 U.S. midterm elections using polling data, economic indicators, and historical outcomes."
+            tags={['Python', 'Statistical Modeling', 'Political Data Science']}
+            link="https://grantbw4.github.io/2026-midterms-forecast/"
+            external={true}
+            category="blog"
+          />
+          <ProjectCard
+            title="Do Handheld Device Bans Save Lives?"
+            description="Staggered difference-in-differences analysis estimating the causal effect of primary enforcement handheld device laws on U.S. traffic fatalities (2010–2022). Implements TWFE, Goodman-Bacon decomposition, and the Callaway & Sant'Anna estimator."
+            tags={['Python', 'Causal Inference', 'Difference-in-Differences', 'Panel Data', 'Policy Evaluation']}
+            link="https://grantbw4.github.io/texting-ban-did/"
+            external={true}
+            category="blog"
           />
           <ProjectCard
             title="2024 Presidential Election Blog"

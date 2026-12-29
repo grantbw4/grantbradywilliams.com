@@ -1,4 +1,3 @@
-import FeaturedResearch from '@/components/FeaturedResearch'
 import ProjectCard from '@/components/ProjectCard'
 import type { Metadata } from 'next'
 
@@ -36,6 +35,22 @@ export default function Projects() {
       category: "paper" as const,
     },
     {
+      title: "2026 Midterms Forecast",
+      description: "Built a Bayesian hierarchical model to forecast the 2026 U.S. midterm elections using polling data, economic indicators, and historical outcomes.",
+      tags: ["Python", "Statistical Modeling", "Political Data Science"],
+      link: "https://grantbw4.github.io/2026-midterms-forecast/",
+      external: true,
+      category: "blog" as const,
+    },
+    {
+      title: "Do Handheld Device Bans Save Lives?",
+      description: "Staggered difference-in-differences analysis estimating the causal effect of primary enforcement handheld device laws on U.S. traffic fatalities (2010–2022). Implements TWFE, Goodman-Bacon decomposition, and the Callaway & Sant'Anna estimator.",
+      tags: ["Python", "Causal Inference", "Difference-in-Differences", "Panel Data", "Policy Evaluation"],
+      link: "https://grantbw4.github.io/texting-ban-did/",
+      external: true,
+      category: "blog" as const,
+    },
+    {
       title: "2024 Presidential Election Blog",
       description: "Weekly forecasting blog analyzing the 2024 presidential election. Built with R, featuring data visualizations, polling analysis, and probabilistic predictions.",
       tags: ["R", "Statistical Modeling", "Data Visualization", "Forecasting"],
@@ -58,6 +73,14 @@ export default function Projects() {
       link: "https://grantbw4.github.io/record-pit/",
       external: true,
       category: "project" as const,
+    },
+    {
+      title: "Rotten Tomatoes & Box Office Revenue",
+      description: "Regression discontinuity analysis of box office revenue near Rotten Tomatoes’ 60% rating thresholds, using 621 wide releases from 2021–2026.",
+      tags: ["Python", "Causal Inference", "Regression Discontinuity", "Data Visualization"],
+      link: "https://grantbw4.github.io/Regression_Discontinuity_RT/",
+      external: true,
+      category: "blog" as const,
     },
     {
       title: "Social Capital and Psychological Well-Being",
@@ -127,7 +150,6 @@ export default function Projects() {
       </p>
 
       <div className="grid gap-4 sm:gap-6">
-        <FeaturedResearch />
         {projects.map((project) => (
           <ProjectCard
             key={project.title}
